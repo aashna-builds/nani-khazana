@@ -1,0 +1,386 @@
+[
+  {
+    "id": "biji-en-01",
+    "lang": "en",
+    "speaker": "Biji",
+    "text": "Dearest gentle reader... or listener, I suppose. Biji here. Do sit down. This is a tale worth hearing, and it begins, as all the best ones do, with a baby.",
+    "file": "biji-en-01.mp3",
+    "durationSeconds": 19.1
+  },
+  {
+    "id": "biji-en-02",
+    "lang": "en",
+    "speaker": "Biji",
+    "text": "Her name is Oosha. In nineteen forty-seven, she was a baby when her Punjabi family left Sargodha for India... a journey, my dears, that a great many families made that year, and none of them chose.",
+    "file": "biji-en-02.mp3",
+    "durationSeconds": 17.41
+  },
+  {
+    "id": "biji-en-03",
+    "lang": "en",
+    "speaker": "Biji",
+    "text": "In Delhi, she lived in a refugee camp. A baby, you understand, remembers nothing of it... but her family, naturally, remembered everything.",
+    "file": "biji-en-03.mp3",
+    "durationSeconds": 13.39
+  },
+  {
+    "id": "biji-en-04",
+    "lang": "en",
+    "speaker": "Biji",
+    "text": "She grew up in Ghantaghar, in Delhi, and in due course married one Shiv Chander Cookrayja... whose family, by the most remarkable coincidence, had precisely the same story.",
+    "file": "biji-en-04.mp3",
+    "durationSeconds": 14.01
+  },
+  {
+    "id": "biji-en-05",
+    "lang": "en",
+    "speaker": "Biji",
+    "text": "Three children followed. Rajan, the eldest. Mona, the middle. And Sachin, the youngest... and, one is told, the cutest. I could not possibly comment. I am merely the narrator.",
+    "file": "biji-en-05.mp3",
+    "durationSeconds": 22.79
+  },
+  {
+    "id": "biji-en-06",
+    "lang": "en",
+    "speaker": "Biji",
+    "text": "Now, the recipes reached her through her family, and she, being a woman of great sense, wrote them down. Sixty-four pages, by hand, in Hindi, with English words sneaking in like uninvited guests. Brown. Slow. Milk. Scandalous.",
+    "file": "biji-en-06.mp3",
+    "durationSeconds": 22.18
+  },
+  {
+    "id": "biji-en-07",
+    "lang": "en",
+    "speaker": "Biji",
+    "text": "Forty-one recipes, all of them for the children, each one ending with two words: बस इतना ही. That's all. A woman who knew when to stop, which is a talent, I assure you, quite rare.",
+    "file": "biji-en-07.mp3",
+    "durationSeconds": 16.84
+  },
+  {
+    "id": "biji-en-08",
+    "lang": "en",
+    "speaker": "Biji",
+    "text": "As for the rest of the family... the children's children, and all that follows... that is a story for another time. And now, to the kitchen.",
+    "file": "biji-en-08.mp3",
+    "durationSeconds": 15.02
+  },
+  {
+    "id": "biji-hi-01",
+    "lang": "hi",
+    "speaker": "Biji",
+    "text": "आओ बच्चों, बैठो मेरे पास... मैं हूँ बीजी। आज एक किस्सा सुनाती हूँ, और हर अच्छा किस्सा शुरू तो एक नन्ही-सी बच्ची से ही होता है।",
+    "file": "biji-hi-01.mp3",
+    "durationSeconds": 15.85
+  },
+  {
+    "id": "biji-hi-02",
+    "lang": "hi",
+    "speaker": "Biji",
+    "text": "नाम है उषा। सन् उन्नीस सौ सैंतालीस में वो बस एक बच्ची थी, जब उसका पंजाबी परिवार सरगोधा से हिंदुस्तान आया... और वो सफ़र, बेटा, उस साल बहुत परिवारों ने किया, पर चुना किसी ने नहीं।",
+    "file": "biji-hi-02.mp3",
+    "durationSeconds": 21.2
+  },
+  {
+    "id": "biji-hi-03",
+    "lang": "hi",
+    "speaker": "Biji",
+    "text": "दिल्ली में वो एक शरणार्थी कैंप में रही। बच्ची को क्या याद रहता... पर घरवालों को तो सब याद था, हाँ जी।",
+    "file": "biji-hi-03.mp3",
+    "durationSeconds": 11.96
+  },
+  {
+    "id": "biji-hi-04",
+    "lang": "hi",
+    "speaker": "Biji",
+    "text": "बड़ी हुई दिल्ली के घंटाघर में, और फिर ब्याह हुआ शिव चन्द्र कुकरेजा से... और देखो क़िस्मत, उनके घर की कहानी भी बिल्कुल वही थी।",
+    "file": "biji-hi-04.mp3",
+    "durationSeconds": 13.52
+  },
+  {
+    "id": "biji-hi-05",
+    "lang": "hi",
+    "speaker": "Biji",
+    "text": "तीन बच्चे हुए। राजन, सबसे बड़ा। मोना, बीच वाली। और सचिन, सबसे छोटा... और सुना है, सबसे प्यारा भी। अब मैं क्या बोलूँ, मैं तो बस सुनाने वाली हूँ।",
+    "file": "biji-hi-05.mp3",
+    "durationSeconds": 23.38
+  },
+  {
+    "id": "biji-hi-06",
+    "lang": "hi",
+    "speaker": "Biji",
+    "text": "रेसिपियाँ उस तक अपने परिवार से पहुँचीं, और उसने, समझदार थी, सब अपने हाथ से लिख लीं। चौंसठ पन्ने, हिंदी में, और अंग्रेज़ी के शब्द बिन बुलाए मेहमान की तरह घुस आए... ब्राउन, स्लो, मिल्क। हाय राम!",
+    "file": "biji-hi-06.mp3",
+    "durationSeconds": 25.99
+  },
+  {
+    "id": "biji-hi-07",
+    "lang": "hi",
+    "speaker": "Biji",
+    "text": "इकतालीस रेसिपियाँ, सब बच्चों के लिए, और हर एक के आख़िर में दो शब्द: बस इतना ही। जिसे रुकना आता हो, वो बड़ी बात है, बेटा।",
+    "file": "biji-hi-07.mp3",
+    "durationSeconds": 16.88
+  },
+  {
+    "id": "biji-hi-08",
+    "lang": "hi",
+    "speaker": "Biji",
+    "text": "बाक़ी परिवार की कहानी... बच्चों के बच्चों की... वो किसी और दिन सुनाऊँगी। और अब, चलो रसोई में।",
+    "file": "biji-hi-08.mp3",
+    "durationSeconds": 12.66
+  },
+  {
+    "id": "nani-en-greeting",
+    "lang": "en",
+    "speaker": "Nani (AI voice)",
+    "text": "Come to my kitchen, let's cook.",
+    "file": "nani-en-greeting.mp3",
+    "durationSeconds": 3.1
+  },
+  {
+    "id": "nani-en-stepPrompt-01",
+    "lang": "en",
+    "speaker": "Nani (AI voice)",
+    "text": "Ready for step one?",
+    "file": "nani-en-stepPrompt-01.mp3",
+    "durationSeconds": 2.75
+  },
+  {
+    "id": "nani-en-stepPrompt-02",
+    "lang": "en",
+    "speaker": "Nani (AI voice)",
+    "text": "Ready for step two?",
+    "file": "nani-en-stepPrompt-02.mp3",
+    "durationSeconds": 2.75
+  },
+  {
+    "id": "nani-en-stepPrompt-03",
+    "lang": "en",
+    "speaker": "Nani (AI voice)",
+    "text": "Ready for step three?",
+    "file": "nani-en-stepPrompt-03.mp3",
+    "durationSeconds": 2.78
+  },
+  {
+    "id": "nani-en-stepPrompt-04",
+    "lang": "en",
+    "speaker": "Nani (AI voice)",
+    "text": "Ready for step four?",
+    "file": "nani-en-stepPrompt-04.mp3",
+    "durationSeconds": 2.83
+  },
+  {
+    "id": "nani-en-stepPrompt-05",
+    "lang": "en",
+    "speaker": "Nani (AI voice)",
+    "text": "Ready for step five?",
+    "file": "nani-en-stepPrompt-05.mp3",
+    "durationSeconds": 2.85
+  },
+  {
+    "id": "nani-en-stepPrompt-06",
+    "lang": "en",
+    "speaker": "Nani (AI voice)",
+    "text": "Ready for step six?",
+    "file": "nani-en-stepPrompt-06.mp3",
+    "durationSeconds": 2.83
+  },
+  {
+    "id": "nani-en-stepPrompt-07",
+    "lang": "en",
+    "speaker": "Nani (AI voice)",
+    "text": "Ready for step seven?",
+    "file": "nani-en-stepPrompt-07.mp3",
+    "durationSeconds": 2.9
+  },
+  {
+    "id": "nani-en-stepPrompt-08",
+    "lang": "en",
+    "speaker": "Nani (AI voice)",
+    "text": "Ready for step eight?",
+    "file": "nani-en-stepPrompt-08.mp3",
+    "durationSeconds": 2.73
+  },
+  {
+    "id": "nani-en-stepPrompt-09",
+    "lang": "en",
+    "speaker": "Nani (AI voice)",
+    "text": "Ready for step nine?",
+    "file": "nani-en-stepPrompt-09.mp3",
+    "durationSeconds": 2.81
+  },
+  {
+    "id": "nani-en-stepPrompt-10",
+    "lang": "en",
+    "speaker": "Nani (AI voice)",
+    "text": "Ready for step ten?",
+    "file": "nani-en-stepPrompt-10.mp3",
+    "durationSeconds": 2.81
+  },
+  {
+    "id": "nani-en-takeYourTime",
+    "lang": "en",
+    "speaker": "Nani (AI voice)",
+    "text": "Take your time, beta.",
+    "file": "nani-en-takeYourTime.mp3",
+    "durationSeconds": 2.83
+  },
+  {
+    "id": "nani-en-taste",
+    "lang": "en",
+    "speaker": "Nani (AI voice)",
+    "text": "Taste it.",
+    "file": "nani-en-taste.mp3",
+    "durationSeconds": 2.43
+  },
+  {
+    "id": "nani-en-finish",
+    "lang": "en",
+    "speaker": "Nani (AI voice)",
+    "text": "All done. बस इतना ही.",
+    "file": "nani-en-finish.mp3",
+    "durationSeconds": 5.29
+  },
+  {
+    "id": "nani-en-unsureAmount-1",
+    "lang": "en",
+    "speaker": "Nani (AI voice)",
+    "text": "This amount isn't clear in my book. Ask family.",
+    "file": "nani-en-unsureAmount-1.mp3",
+    "durationSeconds": 5.83
+  },
+  {
+    "id": "nani-en-unsureAmount-2",
+    "lang": "en",
+    "speaker": "Nani (AI voice)",
+    "text": "I didn't note this amount properly. Ask family before you add it.",
+    "file": "nani-en-unsureAmount-2.mp3",
+    "durationSeconds": 6.26
+  },
+  {
+    "id": "nani-hi-greeting",
+    "lang": "hi",
+    "speaker": "Nani (AI voice)",
+    "text": "आ जा मेरी रसोई में, चल पकाते हैं।",
+    "file": "nani-hi-greeting.mp3",
+    "durationSeconds": 5.63
+  },
+  {
+    "id": "nani-hi-stepPrompt-01",
+    "lang": "hi",
+    "speaker": "Nani (AI voice)",
+    "text": "स्टेप एक के लिए तैयार हो?",
+    "file": "nani-hi-stepPrompt-01.mp3",
+    "durationSeconds": 3.68
+  },
+  {
+    "id": "nani-hi-stepPrompt-02",
+    "lang": "hi",
+    "speaker": "Nani (AI voice)",
+    "text": "स्टेप दो के लिए तैयार हो?",
+    "file": "nani-hi-stepPrompt-02.mp3",
+    "durationSeconds": 3.6
+  },
+  {
+    "id": "nani-hi-stepPrompt-03",
+    "lang": "hi",
+    "speaker": "Nani (AI voice)",
+    "text": "स्टेप तीन के लिए तैयार हो?",
+    "file": "nani-hi-stepPrompt-03.mp3",
+    "durationSeconds": 3.71
+  },
+  {
+    "id": "nani-hi-stepPrompt-04",
+    "lang": "hi",
+    "speaker": "Nani (AI voice)",
+    "text": "स्टेप चार के लिए तैयार हो?",
+    "file": "nani-hi-stepPrompt-04.mp3",
+    "durationSeconds": 3.71
+  },
+  {
+    "id": "nani-hi-stepPrompt-05",
+    "lang": "hi",
+    "speaker": "Nani (AI voice)",
+    "text": "स्टेप पाँच के लिए तैयार हो?",
+    "file": "nani-hi-stepPrompt-05.mp3",
+    "durationSeconds": 3.75
+  },
+  {
+    "id": "nani-hi-stepPrompt-06",
+    "lang": "hi",
+    "speaker": "Nani (AI voice)",
+    "text": "स्टेप छह के लिए तैयार हो?",
+    "file": "nani-hi-stepPrompt-06.mp3",
+    "durationSeconds": 3.6
+  },
+  {
+    "id": "nani-hi-stepPrompt-07",
+    "lang": "hi",
+    "speaker": "Nani (AI voice)",
+    "text": "स्टेप सात के लिए तैयार हो?",
+    "file": "nani-hi-stepPrompt-07.mp3",
+    "durationSeconds": 3.71
+  },
+  {
+    "id": "nani-hi-stepPrompt-08",
+    "lang": "hi",
+    "speaker": "Nani (AI voice)",
+    "text": "स्टेप आठ के लिए तैयार हो?",
+    "file": "nani-hi-stepPrompt-08.mp3",
+    "durationSeconds": 3.75
+  },
+  {
+    "id": "nani-hi-stepPrompt-09",
+    "lang": "hi",
+    "speaker": "Nani (AI voice)",
+    "text": "स्टेप नौ के लिए तैयार हो?",
+    "file": "nani-hi-stepPrompt-09.mp3",
+    "durationSeconds": 3.6
+  },
+  {
+    "id": "nani-hi-stepPrompt-10",
+    "lang": "hi",
+    "speaker": "Nani (AI voice)",
+    "text": "स्टेप दस के लिए तैयार हो?",
+    "file": "nani-hi-stepPrompt-10.mp3",
+    "durationSeconds": 3.65
+  },
+  {
+    "id": "nani-hi-takeYourTime",
+    "lang": "hi",
+    "speaker": "Nani (AI voice)",
+    "text": "आराम से कर, बेटा।",
+    "file": "nani-hi-takeYourTime.mp3",
+    "durationSeconds": 4.58
+  },
+  {
+    "id": "nani-hi-taste",
+    "lang": "hi",
+    "speaker": "Nani (AI voice)",
+    "text": "चखकर देख।",
+    "file": "nani-hi-taste.mp3",
+    "durationSeconds": 3.03
+  },
+  {
+    "id": "nani-hi-finish",
+    "lang": "hi",
+    "speaker": "Nani (AI voice)",
+    "text": "हो गया। बस इतना ही।",
+    "file": "nani-hi-finish.mp3",
+    "durationSeconds": 5.43
+  },
+  {
+    "id": "nani-hi-unsureAmount-1",
+    "lang": "hi",
+    "speaker": "Nani (AI voice)",
+    "text": "ये मात्रा मेरी किताब में साफ़ नहीं है। घर में किसी से पूछ ले।",
+    "file": "nani-hi-unsureAmount-1.mp3",
+    "durationSeconds": 7.49
+  },
+  {
+    "id": "nani-hi-unsureAmount-2",
+    "lang": "hi",
+    "speaker": "Nani (AI voice)",
+    "text": "ये मात्रा मैंने ठीक से नहीं लिखी। डालने से पहले घरवालों से पूछ लेना।",
+    "file": "nani-hi-unsureAmount-2.mp3",
+    "durationSeconds": 8.38
+  }
+]

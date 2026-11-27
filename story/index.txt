@@ -1,0 +1,151 @@
+2:I[8584,["584","static/chunks/584-354afbb93bfb02a1.js","179","static/chunks/app/(site)/story/page-0e2486e5a3730c99.js"],"GarlandRow"]
+3:I[8584,["584","static/chunks/584-354afbb93bfb02a1.js","179","static/chunks/app/(site)/story/page-0e2486e5a3730c99.js"],"Stitched"]
+4:"$Sreact.fragment"
+5:I[6186,["584","static/chunks/584-354afbb93bfb02a1.js","179","static/chunks/app/(site)/story/page-0e2486e5a3730c99.js"],"PortraitStudio"]
+6:I[1646,[],""]
+7:I[6333,[],""]
+8:I[9204,["423","static/chunks/423-44faff265ba14e3f.js","584","static/chunks/584-354afbb93bfb02a1.js","146","static/chunks/146-3460badf06157ebf.js","71","static/chunks/71-e3067d06e8760eea.js","457","static/chunks/app/(site)/layout-b9e4ebb883717962.js"],"ReelStrips"]
+9:I[4423,["423","static/chunks/423-44faff265ba14e3f.js","584","static/chunks/584-354afbb93bfb02a1.js","146","static/chunks/146-3460badf06157ebf.js","71","static/chunks/71-e3067d06e8760eea.js","457","static/chunks/app/(site)/layout-b9e4ebb883717962.js"],""]
+a:I[633,["423","static/chunks/423-44faff265ba14e3f.js","584","static/chunks/584-354afbb93bfb02a1.js","146","static/chunks/146-3460badf06157ebf.js","71","static/chunks/71-e3067d06e8760eea.js","457","static/chunks/app/(site)/layout-b9e4ebb883717962.js"],"NavMenu"]
+b:I[633,["423","static/chunks/423-44faff265ba14e3f.js","584","static/chunks/584-354afbb93bfb02a1.js","146","static/chunks/146-3460badf06157ebf.js","71","static/chunks/71-e3067d06e8760eea.js","457","static/chunks/app/(site)/layout-b9e4ebb883717962.js"],"LangToggle"]
+c:I[633,["423","static/chunks/423-44faff265ba14e3f.js","584","static/chunks/584-354afbb93bfb02a1.js","146","static/chunks/146-3460badf06157ebf.js","71","static/chunks/71-e3067d06e8760eea.js","457","static/chunks/app/(site)/layout-b9e4ebb883717962.js"],"CalmToggle"]
+d:I[4406,["423","static/chunks/423-44faff265ba14e3f.js","584","static/chunks/584-354afbb93bfb02a1.js","146","static/chunks/146-3460badf06157ebf.js","71","static/chunks/71-e3067d06e8760eea.js","457","static/chunks/app/(site)/layout-b9e4ebb883717962.js"],"MusicToggle"]
+e:I[8947,["423","static/chunks/423-44faff265ba14e3f.js","584","static/chunks/584-354afbb93bfb02a1.js","146","static/chunks/146-3460badf06157ebf.js","71","static/chunks/71-e3067d06e8760eea.js","457","static/chunks/app/(site)/layout-b9e4ebb883717962.js"],"MoodPicker"]
+f:I[8290,["423","static/chunks/423-44faff265ba14e3f.js","584","static/chunks/584-354afbb93bfb02a1.js","146","static/chunks/146-3460badf06157ebf.js","71","static/chunks/71-e3067d06e8760eea.js","457","static/chunks/app/(site)/layout-b9e4ebb883717962.js"],"CursorHalo"]
+10:I[4138,["185","static/chunks/app/layout-31fb3bd969872bec.js"],"LangProvider"]
+95:I[8068,["185","static/chunks/app/layout-31fb3bd969872bec.js"],"IntroScene"]
+18:{"className":"en","children":"Nani's favourite ♥"}
+17:["$","span",null,"$18"]
+1a:{"className":"hi-only","children":"नानी की पसंदीदा ♥"}
+19:["$","span",null,"$1a"]
+16:["$17","$19"]
+15:{"className":"reel-fav","children":"$16"}
+14:["$","em",null,"$15"]
+1f:{"children":"Golgappa"}
+1e:["$","b",null,"$1f"]
+21:{"children":"Puchka"}
+20:["$","b",null,"$21"]
+23:{"children":"Gupchup"}
+22:["$","b",null,"$23"]
+25:{"children":"same snack, many names"}
+24:["$","i",null,"$25"]
+1d:["$1e","$20","$22","$24"]
+1c:{"className":"en","children":"$1d"}
+1b:["$","span",null,"$1c"]
+2a:{"children":"Pani"}
+29:["$","b",null,"$2a"]
+2c:{"children":"puri"}
+2b:["$","b",null,"$2c"]
+2e:{"children":"♥"}
+2d:["$","s",null,"$2e"]
+28:["$29","$2b","$2d"]
+27:{"className":"reel-short","aria-hidden":"true","children":"$28"}
+26:["$","span",null,"$27"]
+33:{"children":"गोलगप्पा"}
+32:["$","b",null,"$33"]
+35:{"children":"पुचका"}
+34:["$","b",null,"$35"]
+37:{"children":"गुपचुप"}
+36:["$","b",null,"$37"]
+39:{"children":"एक ही चटपटा, कई नाम"}
+38:["$","i",null,"$39"]
+31:["$32","$34","$36","$38"]
+30:{"className":"hi-only","children":"$31"}
+2f:["$","span",null,"$30"]
+13:["$14","$1b","$26","$2f"]
+12:{"className":"reel-fact","children":"$13"}
+11:["$","div",null,"$12"]
+3e:{"d":"M12 8 L14 52 L40 54 Z","fill":"#F0B24E","stroke":"#6F360D","strokeWidth":"2","strokeLinejoin":"round"}
+3d:["$","path",null,"$3e"]
+40:{"d":"M12 8 L40 54 L56 46 Z","fill":"#C97A22","stroke":"#6F360D","strokeWidth":"2","strokeLinejoin":"round"}
+3f:["$","path",null,"$40"]
+42:{"d":"M14 52 L40 54 L56 46","stroke":"#5E2D0A","strokeWidth":"3","strokeLinecap":"round","strokeDasharray":"1.5 4","fill":"none"}
+41:["$","path",null,"$42"]
+3c:["$3d","$3f","$41"]
+3b:{"viewBox":"0 0 64 64","aria-hidden":"true","children":"$3c"}
+3a:["$","svg",null,"$3b"]
+47:{"d":"M32 32 m0 0 c0-4 6-4 6 0 c0 8-14 8-14-2 c0-12 22-12 22 2 c0 16-30 16-30-4 c0-20 38-20 38 4","fill":"none","stroke":"#F08A1C","strokeWidth":"5","strokeLinecap":"round"}
+46:["$","path",null,"$47"]
+49:{"d":"M32 32 m0 0 c0-4 6-4 6 0 c0 8-14 8-14-2 c0-12 22-12 22 2 c0 16-30 16-30-4 c0-20 38-20 38 4","fill":"none","stroke":"#FFD27A","strokeWidth":"1.6","strokeLinecap":"round","opacity":".8"}
+48:["$","path",null,"$49"]
+45:["$46","$48"]
+44:{"viewBox":"0 0 64 64","aria-hidden":"true","children":"$45"}
+43:["$","svg",null,"$44"]
+4e:{"d":"M16 26 H48 L44 54 Q43 58 39 58 H25 Q21 58 20 54 Z","fill":"#B5582B","stroke":"#6A2D12","strokeWidth":"2","strokeLinejoin":"round"}
+4d:["$","path",null,"$4e"]
+50:{"cx":"32","cy":"26","rx":"16","ry":"4","fill":"#E7A56A","stroke":"#6A2D12","strokeWidth":"2"}
+4f:["$","ellipse",null,"$50"]
+52:{"d":"M26 16 q-3-5 0-9 M34 16 q-3-5 0-9 M42 16 q-3-5 0-9","fill":"none","stroke":"#FFE9C2","strokeWidth":"2.4","strokeLinecap":"round","opacity":".8"}
+51:["$","path",null,"$52"]
+4c:["$4d","$4f","$51"]
+4b:{"viewBox":"0 0 64 64","aria-hidden":"true","children":"$4c"}
+4a:["$","svg",null,"$4b"]
+57:{"d":"M8 34 H56 Q54 54 32 54 Q10 54 8 34 Z","fill":"#F3E7CF","stroke":"#7A5A2E","strokeWidth":"2","strokeLinejoin":"round"}
+56:["$","path",null,"$57"]
+59:{"d":"M12 34 Q32 20 52 34 Z","fill":"#FFF8E6"}
+58:["$","path",null,"$59"]
+5b:{"cx":"25","cy":"30","r":"8","fill":"#B9823B","stroke":"#7A4A14","strokeWidth":"1.6"}
+5a:["$","circle",null,"$5b"]
+5d:{"cx":"39","cy":"30","r":"8","fill":"#B9823B","stroke":"#7A4A14","strokeWidth":"1.6"}
+5c:["$","circle",null,"$5d"]
+5f:{"d":"M18 28 q14-8 28 0","fill":"none","stroke":"#FFF8E6","strokeWidth":"5","strokeLinecap":"round"}
+5e:["$","path",null,"$5f"]
+61:{"d":"M24 24 q8 3 16 0","fill":"none","stroke":"#6FCB72","strokeWidth":"2","strokeLinecap":"round"}
+60:["$","path",null,"$61"]
+63:{"cx":"28","cy":"23","r":"1.5","fill":"#C2185B"}
+62:["$","circle",null,"$63"]
+65:{"cx":"36","cy":"22","r":"1.5","fill":"#C2185B"}
+64:["$","circle",null,"$65"]
+67:{"cx":"32","cy":"25","r":"1.3","fill":"#7A3E10"}
+66:["$","circle",null,"$67"]
+55:["$56","$58","$5a","$5c","$5e","$60","$62","$64","$66"]
+54:{"viewBox":"0 0 64 64","aria-hidden":"true","children":"$55"}
+53:["$","svg",null,"$54"]
+6c:{"cx":"32","cy":"44","rx":"26","ry":"9","fill":"#F3E7CF","stroke":"#7A5A2E","strokeWidth":"2"}
+6b:["$","ellipse",null,"$6c"]
+6e:{"cx":"32","cy":"36","rx":"18","ry":"11","fill":"#DFA040","stroke":"#8A4A12","strokeWidth":"2"}
+6d:["$","ellipse",null,"$6e"]
+70:{"d":"M22 32 q10-6 20 0","fill":"none","stroke":"#F7CD7B","strokeWidth":"2","opacity":".8"}
+6f:["$","path",null,"$70"]
+72:{"d":"M20 34 q12 6 24 0","fill":"none","stroke":"#6FCB72","strokeWidth":"3","strokeLinecap":"round"}
+71:["$","path",null,"$72"]
+74:{"cx":"30","cy":"31","r":"2","fill":"#C2185B"}
+73:["$","circle",null,"$74"]
+76:{"cx":"38","cy":"33","r":"2","fill":"#7A3E10"}
+75:["$","circle",null,"$76"]
+6a:["$6b","$6d","$6f","$71","$73","$75"]
+69:{"viewBox":"0 0 64 64","aria-hidden":"true","children":"$6a"}
+68:["$","svg",null,"$69"]
+7b:{"d":"M18 12 H46 L42 56 Q41 59 38 59 H26 Q23 59 22 56 Z","fill":"#E7F2E3","stroke":"#4D6B47","strokeWidth":"2","strokeLinejoin":"round","opacity":".95"}
+7a:["$","path",null,"$7b"]
+7d:{"d":"M20 24 H44 L41 55 Q40 57 38 57 H26 Q24 57 23 55 Z","fill":"#6FCB72"}
+7c:["$","path",null,"$7d"]
+7f:{"cx":"28","cy":"34","r":"2","fill":"#A8E5AB"}
+7e:["$","circle",null,"$7f"]
+81:{"cx":"36","cy":"42","r":"2.4","fill":"#A8E5AB"}
+80:["$","circle",null,"$81"]
+83:{"cx":"31","cy":"49","r":"1.6","fill":"#A8E5AB"}
+82:["$","circle",null,"$83"]
+85:{"d":"M40 14 q8-6 12-2 q-4 6-12 2 Z","fill":"#2E7D32"}
+84:["$","path",null,"$85"]
+79:["$7a","$7c","$7e","$80","$82","$84"]
+78:{"viewBox":"0 0 64 64","aria-hidden":"true","children":"$79"}
+77:["$","svg",null,"$78"]
+8a:{"d":"M31 40 H33 V60","stroke":"#B88A4B","strokeWidth":"3","strokeLinecap":"round"}
+89:["$","path",null,"$8a"]
+8c:{"d":"M18 40 V16 Q18 6 32 6 Q46 6 46 16 V40 Z","fill":"#F7D9C6","stroke":"#8A5A3A","strokeWidth":"2","strokeLinejoin":"round"}
+8b:["$","path",null,"$8c"]
+8e:{"d":"M18 28 H46","stroke":"#C2185B","strokeWidth":"2.4","opacity":".7"}
+8d:["$","path",null,"$8e"]
+90:{"cx":"26","cy":"18","r":"1.8","fill":"#8BC34A"}
+8f:["$","circle",null,"$90"]
+92:{"cx":"36","cy":"23","r":"1.8","fill":"#8BC34A"}
+91:["$","circle",null,"$92"]
+94:{"cx":"30","cy":"34","r":"1.8","fill":"#8BC34A"}
+93:["$","circle",null,"$94"]
+88:["$89","$8b","$8d","$8f","$91","$93"]
+87:{"viewBox":"0 0 64 64","aria-hidden":"true","children":"$88"}
+86:["$","svg",null,"$87"]
+0:["qu6Gnb2W1meHbWwKq0nan",[[["",{"children":["(site)",{"children":["story",{"children":["__PAGE__",{}]}]}]},"$undefined","$undefined",true],["",{"children":["(site)",{"children":["story",{"children":["__PAGE__",{},[["$L1",[["$","$L2",null,{}],["$","div",null,{"className":"story","children":[["$","article",null,{"className":"sheet","children":[["$","$L3",null,{"className":"edge stitch ","duration":900}],["$","div",null,{"className":"en","children":[["$","h1","0",{"children":"Usha's story"}],["$","p","1",{"children":["Her name is Usha. To her grandchildren, she is Nani."]}],["$","p","2",{"children":["Usha was a baby in 1947, when her Punjabi family left Sargodha, in what is now Pakistan, and came to India. It was the year of Partition. Many families made that same journey, and hers was one of them. In Delhi, she lived in a refugee camp. She was too small to remember it the way the grown-ups did. She grew up in Ghantaghar, in Delhi."]}],["$","p","3",{"children":["She married Shiv Chander Kukreja, whose family had the same story: Punjabi, uprooted in 1947, and starting again. Together they had three children. Rajan is the eldest. Mona is in the middle. Sachin is the youngest, and the cutest. Food was how a family stayed a family. The recipes reached Usha through her own family, and in time she wrote them down herself."]}],["$","p","4",{"children":["She filled 64 pages by hand, in Hindi, with English words slipping in where they felt right: Brown, Slow, Milk. Across the top of the first page she wrote:"]}],["$","blockquote","5",{"children":[["$","$4","0",{"children":[["जय गुरु जी"],["$","br",null,{}]]}],["$","$4","1",{"children":[["नानी दादी की अपनी Recipe's का खजाना"],["$","br",null,{}]]}],["$","$4","2",{"children":[["बच्चों के लिये"],["$","br",null,{}]]}],["$","$4","3",{"children":[["Old and New Recipe's"],false]}]]}],["$","p","6",{"children":["A treasure of recipes, for the children."]}],["$","p","7",{"children":["There are 41 of them: sweets, kadhi, rajma, dal makhani, shahi paneer, sarson ka saag, pickles, kanji, chutneys, pav bhaji, sandwiches. She ends each one the same way, with two words: ",["$","em","0",{"children":"बस इतना ही."}]," That's all."]}],["$","p","8",{"children":["This site keeps her book as she wrote it, so it can be cooked from. The rest of the family's story, the children and the children's children, is for some other time."]}]]}],["$","div",null,{"className":"hi-only","lang":"hi","children":[["$","h1","0",{"children":"उषा जी की कहानी"}],["$","p","1",{"children":["उनका नाम उषा है। नाती-पोते उन्हें नानी कहते हैं।"]}],["$","p","2",{"children":["1947 में, जब बँटवारा हुआ, उषा एक छोटी-सी बच्ची थीं। उनका पंजाबी परिवार सरगोधा से, जो अब पाकिस्तान में है, हिंदुस्तान आया। बहुत-से परिवारों ने वही सफ़र तय किया, उनका परिवार भी उन्हीं में से एक था। दिल्ली में वे एक शरणार्थी कैंप में रहीं। वे इतनी छोटी थीं कि बड़ों की तरह उन दिनों को याद नहीं रख सकती थीं। उनका बचपन दिल्ली के घंटाघर में बीता।"]}],["$","p","3",{"children":["फिर उनकी शादी शिव चन्द्र कुकरेजा से हुई। उनके परिवार की कहानी भी वही थी: पंजाबी, 1947 में उजड़कर, फिर से नई शुरुआत करने वाला। दोनों के तीन बच्चे हुए। राजन सबसे बड़े हैं, मोना बीच की हैं, और सचिन सबसे छोटे, और सबसे प्यारे। खाना ही वह धागा था जो परिवार को जोड़े रखता था। रेसिपियाँ उषा जी तक उनके अपने परिवार से पहुँचीं, और समय के साथ उन्होंने उन्हें अपने हाथ से लिख लिया।"]}],["$","p","4",{"children":["उन्होंने 64 पन्ने हिंदी में, अपने हाथ से भरे, जिनमें अंग्रेज़ी के शब्द भी अपनी जगह बनाकर आ गए: Brown, Slow, Milk। पहले पन्ने पर उन्होंने लिखा:"]}],["$","blockquote","5",{"children":[["$","$4","0",{"children":[["जय गुरु जी"],["$","br",null,{}]]}],["$","$4","1",{"children":[["नानी दादी की अपनी Recipe's का खजाना"],["$","br",null,{}]]}],["$","$4","2",{"children":[["बच्चों के लिये"],["$","br",null,{}]]}],["$","$4","3",{"children":[["Old and New Recipe's"],false]}]]}],["$","p","6",{"children":["बच्चों के लिए रेसिपियों का खजाना।"]}],["$","p","7",{"children":["इसमें 41 रेसिपियाँ हैं: मिठाइयाँ, कढ़ी, राजमा, दाल मखनी, शाही पनीर, सरसों का साग, अचार, काँजी, चटनियाँ, पाव भाजी, सैंडविच। हर रेसिपी वे एक ही तरह ख़त्म करती हैं, दो शब्दों में: ",["$","em","0",{"children":"बस इतना ही।"}]]}],["$","p","8",{"children":["यह साइट उनकी किताब को सँभालकर रखती है, ताकि उससे खाना पकता रहे। परिवार की बाक़ी कहानी, बच्चों की और बच्चों के बच्चों की, किसी और दिन।"]}]]}],["$","p",null,{"className":"sr-only","children":[["$","span",null,{"className":"en","children":"Usha's story"}],["$","span",null,{"className":"hi-only","children":"उषा जी की कहानी"}]]}]]}],["$","aside",null,{"className":"aside","children":["$","figure",null,{"className":"print","children":["$","div",null,{"className":"pframe ","style":{"--w":"40px"},"children":[["$","$L3",null,{"className":"pf pf-t"}],["$","$L3",null,{"className":"pf pf-b"}],["$","$L3",null,{"className":"pf pf-l","direction":"ttb"}],["$","$L3",null,{"className":"pf pf-r","direction":"ttb"}],["$","div",null,{"className":"mat","style":{"background":"var(--mat)","padding":10},"children":["$","$L5",null,{"alt":"Usha, a portrait"}]}]]}]}]}]]}]],null],null],null]},[null,["$","$L6",null,{"parallelRouterKey":"children","segmentPath":["children","(site)","children","story","children"],"error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","notFoundStyles":"$undefined"}]],null]},[[null,[["$","$L8",null,{"items":[{"name":"Pani puri","node":["$","div",null,{"className":"reel-fact","children":[["$","em",null,{"className":"reel-fav","children":[["$","span",null,{"className":"en","children":"Nani's favourite ♥"}],["$","span",null,{"className":"hi-only","children":"नानी की पसंदीदा ♥"}]]}],["$","span",null,{"className":"en","children":[["$","b",null,{"children":"Golgappa"}],["$","b",null,{"children":"Puchka"}],["$","b",null,{"children":"Gupchup"}],["$","i",null,{"children":"same snack, many names"}]]}],["$","span",null,{"className":"reel-short","aria-hidden":"true","children":[["$","b",null,{"children":"Pani"}],["$","b",null,{"children":"puri"}],["$","s",null,{"children":"♥"}]]}],["$","span",null,{"className":"hi-only","children":[["$","b",null,{"children":"गोलगप्पा"}],["$","b",null,{"children":"पुचका"}],["$","b",null,{"children":"गुपचुप"}],["$","i",null,{"children":"एक ही चटपटा, कई नाम"}]]}]]}],"link":"/recipes/p53-golgappe-pani"},{"name":"Samosa","node":["$","svg",null,{"viewBox":"0 0 64 64","aria-hidden":"true","children":[["$","path",null,{"d":"M12 8 L14 52 L40 54 Z","fill":"#F0B24E","stroke":"#6F360D","strokeWidth":"2","strokeLinejoin":"round"}],["$","path",null,{"d":"M12 8 L40 54 L56 46 Z","fill":"#C97A22","stroke":"#6F360D","strokeWidth":"2","strokeLinejoin":"round"}],["$","path",null,{"d":"M14 52 L40 54 L56 46","stroke":"#5E2D0A","strokeWidth":"3","strokeLinecap":"round","strokeDasharray":"1.5 4","fill":"none"}]]}],"link":"$undefined"},{"name":"Jalebi","node":["$","svg",null,{"viewBox":"0 0 64 64","aria-hidden":"true","children":[["$","path",null,{"d":"M32 32 m0 0 c0-4 6-4 6 0 c0 8-14 8-14-2 c0-12 22-12 22 2 c0 16-30 16-30-4 c0-20 38-20 38 4","fill":"none","stroke":"#F08A1C","strokeWidth":"5","strokeLinecap":"round"}],["$","path",null,{"d":"M32 32 m0 0 c0-4 6-4 6 0 c0 8-14 8-14-2 c0-12 22-12 22 2 c0 16-30 16-30-4 c0-20 38-20 38 4","fill":"none","stroke":"#FFD27A","strokeWidth":"1.6","strokeLinecap":"round","opacity":".8"}]]}],"link":"$undefined"},{"name":"Chai","node":["$","svg",null,{"viewBox":"0 0 64 64","aria-hidden":"true","children":[["$","path",null,{"d":"M16 26 H48 L44 54 Q43 58 39 58 H25 Q21 58 20 54 Z","fill":"#B5582B","stroke":"#6A2D12","strokeWidth":"2","strokeLinejoin":"round"}],["$","ellipse",null,{"cx":"32","cy":"26","rx":"16","ry":"4","fill":"#E7A56A","stroke":"#6A2D12","strokeWidth":"2"}],["$","path",null,{"d":"M26 16 q-3-5 0-9 M34 16 q-3-5 0-9 M42 16 q-3-5 0-9","fill":"none","stroke":"#FFE9C2","strokeWidth":"2.4","strokeLinecap":"round","opacity":".8"}]]}],"link":"$undefined"},{"name":"Dahi bhalle","node":["$","svg",null,{"viewBox":"0 0 64 64","aria-hidden":"true","children":[["$","path",null,{"d":"M8 34 H56 Q54 54 32 54 Q10 54 8 34 Z","fill":"#F3E7CF","stroke":"#7A5A2E","strokeWidth":"2","strokeLinejoin":"round"}],["$","path",null,{"d":"M12 34 Q32 20 52 34 Z","fill":"#FFF8E6"}],["$","circle",null,{"cx":"25","cy":"30","r":"8","fill":"#B9823B","stroke":"#7A4A14","strokeWidth":"1.6"}],["$","circle",null,{"cx":"39","cy":"30","r":"8","fill":"#B9823B","stroke":"#7A4A14","strokeWidth":"1.6"}],["$","path",null,{"d":"M18 28 q14-8 28 0","fill":"none","stroke":"#FFF8E6","strokeWidth":"5","strokeLinecap":"round"}],["$","path",null,{"d":"M24 24 q8 3 16 0","fill":"none","stroke":"#6FCB72","strokeWidth":"2","strokeLinecap":"round"}],["$","circle",null,{"cx":"28","cy":"23","r":"1.5","fill":"#C2185B"}],["$","circle",null,{"cx":"36","cy":"22","r":"1.5","fill":"#C2185B"}],["$","circle",null,{"cx":"32","cy":"25","r":"1.3","fill":"#7A3E10"}]]}],"link":"/recipes/p36-dahi-malle"},{"name":"Aloo tikki","node":["$","svg",null,{"viewBox":"0 0 64 64","aria-hidden":"true","children":[["$","ellipse",null,{"cx":"32","cy":"44","rx":"26","ry":"9","fill":"#F3E7CF","stroke":"#7A5A2E","strokeWidth":"2"}],["$","ellipse",null,{"cx":"32","cy":"36","rx":"18","ry":"11","fill":"#DFA040","stroke":"#8A4A12","strokeWidth":"2"}],["$","path",null,{"d":"M22 32 q10-6 20 0","fill":"none","stroke":"#F7CD7B","strokeWidth":"2","opacity":".8"}],["$","path",null,{"d":"M20 34 q12 6 24 0","fill":"none","stroke":"#6FCB72","strokeWidth":"3","strokeLinecap":"round"}],["$","circle",null,{"cx":"30","cy":"31","r":"2","fill":"#C2185B"}],["$","circle",null,{"cx":"38","cy":"33","r":"2","fill":"#7A3E10"}]]}],"link":"$undefined"},{"name":"Jaljeera","node":["$","svg",null,{"viewBox":"0 0 64 64","aria-hidden":"true","children":[["$","path",null,{"d":"M18 12 H46 L42 56 Q41 59 38 59 H26 Q23 59 22 56 Z","fill":"#E7F2E3","stroke":"#4D6B47","strokeWidth":"2","strokeLinejoin":"round","opacity":".95"}],["$","path",null,{"d":"M20 24 H44 L41 55 Q40 57 38 57 H26 Q24 57 23 55 Z","fill":"#6FCB72"}],["$","circle",null,{"cx":"28","cy":"34","r":"2","fill":"#A8E5AB"}],["$","circle",null,{"cx":"36","cy":"42","r":"2.4","fill":"#A8E5AB"}],["$","circle",null,{"cx":"31","cy":"49","r":"1.6","fill":"#A8E5AB"}],["$","path",null,{"d":"M40 14 q8-6 12-2 q-4 6-12 2 Z","fill":"#2E7D32"}]]}],"link":"$undefined"},{"name":"Kulfi","node":["$","svg",null,{"viewBox":"0 0 64 64","aria-hidden":"true","children":[["$","path",null,{"d":"M31 40 H33 V60","stroke":"#B88A4B","strokeWidth":"3","strokeLinecap":"round"}],["$","path",null,{"d":"M18 40 V16 Q18 6 32 6 Q46 6 46 16 V40 Z","fill":"#F7D9C6","stroke":"#8A5A3A","strokeWidth":"2","strokeLinejoin":"round"}],["$","path",null,{"d":"M18 28 H46","stroke":"#C2185B","strokeWidth":"2.4","opacity":".7"}],["$","circle",null,{"cx":"26","cy":"18","r":"1.8","fill":"#8BC34A"}],["$","circle",null,{"cx":"36","cy":"23","r":"1.8","fill":"#8BC34A"}],["$","circle",null,{"cx":"30","cy":"34","r":"1.8","fill":"#8BC34A"}]]}],"link":"$undefined"}],"allSlugs":["p02-suji-halwa","p03-fruit-cream","p04-janmashtami-prashad","p06-chawal-ki-kheer","p07-meethe-chawal","p09-chane-ka-masala","p10-safed-chane","p11-dum-aloo","p12-bharwan-tamatar","p14-sindhi-kadhi","p16-punjabi-kadhi","p18-rajma","p20-tawa-sabzi","p22-snacks-vegetables","p24-dal-makhani","p26-sambhar","p28-shahi-paneer","p30-sarson-ka-saag","p32-bhindi-aloo-pyaz","p34-besan-ke-gatte","p36-dahi-malle","p38-imli-ki-chatni","p39-nariyal-ki-chatni","p40-amchur-ki-chatni","p41-doiyon-ki-sabzi","p43-veg-upma","p45-gobhi-aloo-fry","p46-corn-rice","p47-fruit-cream","p48-idli-batter","p49-gobhi-shalgam-gajar-achar","p52-nimbu-achar","p53-golgappe-pani","p54-kanji-bade","p56-kanji-gajar","p57-ghiye-achar","p58-imli-chatni","p59-sandwich-chatni","p60-pav-bhaji","p62-triple-sandwich","p63-hang-curd-sandwich"]}],["$","div",null,{"className":"screen","children":[[["$","$L3",null,{"className":"band stitch ","style":"$undefined"}],["$","header",null,{"className":"mast","children":[["$","$L9",null,{"href":"/","className":"logo serif","children":[["$","span",null,{"className":"en","children":"Nani ka Khazana"}],["$","span",null,{"className":"hi-only","children":"नानी का खज़ाना"}]]}],["$","$L9",null,{"href":"/#recipes","className":"nav nav-wide","children":[["$","span",null,{"className":"en","children":"Recipes"}],["$","span",null,{"className":"hi-only","children":"रेसिपी"}]]}],["$","$L9",null,{"href":"/story","className":"nav nav-wide","children":[["$","span",null,{"className":"en","children":"Usha's story"}],["$","span",null,{"className":"hi-only","children":"उषा जी की कहानी"}]]}],["$","$La",null,{"label":{"en":"Menu","hi":"मेन्यू"},"children":[["$","$L9",null,{"href":"/#recipes","className":"nav","children":[["$","span",null,{"className":"en","children":"Recipes"}],["$","span",null,{"className":"hi-only","children":"रेसिपी"}]]}],["$","$L9",null,{"href":"/story","className":"nav","children":[["$","span",null,{"className":"en","children":"Usha's story"}],["$","span",null,{"className":"hi-only","children":"उषा जी की कहानी"}]]}]]}],["$","$Lb",null,{}],["$","$Lc",null,{"label":{"en":"Calm mode","hi":"शांत मोड"}}],["$","$Ld",null,{"on":{"en":"Music on","hi":"संगीत चालू"},"off":{"en":"Music off","hi":"संगीत बंद"},"label":{"en":"Background music","hi":"पीछे का संगीत"}}],["$","$Le",null,{}]]}]],["$","main",null,{"children":["$","$L6",null,{"parallelRouterKey":"children","segmentPath":["children","(site)","children"],"error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","notFoundStyles":"$undefined"}]}],["$","$Lf",null,{}],[["$","$L3",null,{"className":"band stitch band-rani","style":"$undefined"}],["$","footer",null,{"className":"foot","children":[["$","div",null,{"className":"big en","children":"For the children."}],["$","div",null,{"className":"big hi-only","children":"बच्चों के लिये।"}],["$","div",null,{"className":"cr","children":[[["$","span",null,{"className":"en","children":"Presented by Usha"}],["$","span",null,{"className":"hi-only","children":"उषा जी की ओर से"}]]," · ",[["$","span",null,{"className":"en","children":"Nani ka Khazana"}],["$","span",null,{"className":"hi-only","children":"नानी का खज़ाना"}]]]}]]}]]]}]]],null],null]},[[[["$","link","0",{"rel":"stylesheet","href":"/nani-khazana/_next/static/css/bcf820fa9ef34572.css","precedence":"next","crossOrigin":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/nani-khazana/_next/static/css/0305dae39e47b625.css","precedence":"next","crossOrigin":"$undefined"}]],["$","html",null,{"lang":"en","className":"__variable_2eb5e0 __variable_47a24d __variable_0f6e36 __variable_e20b4a __variable_6a86a2","suppressHydrationWarning":true,"children":[["$","head",null,{"children":["$","script",null,{"dangerouslySetInnerHTML":{"__html":"try{var d=document.documentElement;d.classList.add('fx');var lang=localStorage.getItem('nkk-lang')==='hi';var calm=localStorage.getItem('nkk-calm')==='1';if(lang){d.dataset.lang='hi';d.lang='hi'}if(calm){d.classList.add('calm')}var rm=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;if((location.pathname.replace('/nani-khazana','')||'/')==='/'&&!location.hash&&!rm&&!calm&&(!localStorage.getItem('nkk_intro_seen')||/[?&]intro(=|&|$)/.test(location.search))){localStorage.setItem('nkk_intro_seen','1');d.classList.add('intro-on')}}catch(e){}"}}]}],["$","body",null,{"children":["$","$L10",null,{"children":[["$","$L6",null,{"parallelRouterKey":"children","segmentPath":["children"],"error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","$L8",null,{"items":[{"name":"Pani puri","node":"$11","link":"/recipes/p53-golgappe-pani"},{"name":"Samosa","node":"$3a","link":"$undefined"},{"name":"Jalebi","node":"$43","link":"$undefined"},{"name":"Chai","node":"$4a","link":"$undefined"},{"name":"Dahi bhalle","node":"$53","link":"/recipes/p36-dahi-malle"},{"name":"Aloo tikki","node":"$68","link":"$undefined"},{"name":"Jaljeera","node":"$77","link":"$undefined"},{"name":"Kulfi","node":"$86","link":"$undefined"}],"allSlugs":["p02-suji-halwa","p03-fruit-cream","p04-janmashtami-prashad","p06-chawal-ki-kheer","p07-meethe-chawal","p09-chane-ka-masala","p10-safed-chane","p11-dum-aloo","p12-bharwan-tamatar","p14-sindhi-kadhi","p16-punjabi-kadhi","p18-rajma","p20-tawa-sabzi","p22-snacks-vegetables","p24-dal-makhani","p26-sambhar","p28-shahi-paneer","p30-sarson-ka-saag","p32-bhindi-aloo-pyaz","p34-besan-ke-gatte","p36-dahi-malle","p38-imli-ki-chatni","p39-nariyal-ki-chatni","p40-amchur-ki-chatni","p41-doiyon-ki-sabzi","p43-veg-upma","p45-gobhi-aloo-fry","p46-corn-rice","p47-fruit-cream","p48-idli-batter","p49-gobhi-shalgam-gajar-achar","p52-nimbu-achar","p53-golgappe-pani","p54-kanji-bade","p56-kanji-gajar","p57-ghiye-achar","p58-imli-chatni","p59-sandwich-chatni","p60-pav-bhaji","p62-triple-sandwich","p63-hang-curd-sandwich"]}],["$","div",null,{"className":"screen","children":[[["$","$L3",null,{"className":"band stitch ","style":"$undefined"}],["$","header",null,{"className":"mast","children":[["$","$L9",null,{"href":"/","className":"logo serif","children":[["$","span",null,{"className":"en","children":"Nani ka Khazana"}],["$","span",null,{"className":"hi-only","children":"नानी का खज़ाना"}]]}],["$","$L9",null,{"href":"/#recipes","className":"nav nav-wide","children":[["$","span",null,{"className":"en","children":"Recipes"}],["$","span",null,{"className":"hi-only","children":"रेसिपी"}]]}],["$","$L9",null,{"href":"/story","className":"nav nav-wide","children":[["$","span",null,{"className":"en","children":"Usha's story"}],["$","span",null,{"className":"hi-only","children":"उषा जी की कहानी"}]]}],["$","$La",null,{"label":{"en":"Menu","hi":"मेन्यू"},"children":[["$","$L9",null,{"href":"/#recipes","className":"nav","children":[["$","span",null,{"className":"en","children":"Recipes"}],["$","span",null,{"className":"hi-only","children":"रेसिपी"}]]}],["$","$L9",null,{"href":"/story","className":"nav","children":[["$","span",null,{"className":"en","children":"Usha's story"}],["$","span",null,{"className":"hi-only","children":"उषा जी की कहानी"}]]}]]}],["$","$Lb",null,{}],["$","$Lc",null,{"label":{"en":"Calm mode","hi":"शांत मोड"}}],["$","$Ld",null,{"on":{"en":"Music on","hi":"संगीत चालू"},"off":{"en":"Music off","hi":"संगीत बंद"},"label":{"en":"Background music","hi":"पीछे का संगीत"}}],["$","$Le",null,{}]]}]],["$","main",null,{"children":["$","div",null,{"className":"stub","children":[["$","h1",null,{"className":"serif","children":[["$","span",null,{"className":"en","children":"Page not found"}],["$","span",null,{"className":"hi-only","children":"पन्ना नहीं मिला"}]]}],["$","p",null,{"children":[["$","span",null,{"className":"en","children":"Nani didn't write this page. Let's go back to the recipes."}],["$","span",null,{"className":"hi-only","children":"नानी ने यह पन्ना नहीं लिखा। चलो वापस रेसिपियों पर चलें।"}]]}],["$","$L9",null,{"className":"pill m","href":"/#recipes","children":[["$","span",null,{"className":"en","children":"Back to recipes"}],["$","span",null,{"className":"hi-only","children":"रेसिपियों पर वापस"}]]}]]}]}],["$","$Lf",null,{}],[["$","$L3",null,{"className":"band stitch band-rani","style":"$undefined"}],["$","footer",null,{"className":"foot","children":[["$","div",null,{"className":"big en","children":"For the children."}],["$","div",null,{"className":"big hi-only","children":"बच्चों के लिये।"}],["$","div",null,{"className":"cr","children":[[["$","span",null,{"className":"en","children":"Presented by Usha"}],["$","span",null,{"className":"hi-only","children":"उषा जी की ओर से"}]]," · ",[["$","span",null,{"className":"en","children":"Nani ka Khazana"}],["$","span",null,{"className":"hi-only","children":"नानी का खज़ाना"}]]]}]]}]]]}]],"notFoundStyles":[]}],["$","$L95",null,{"credit":{"en":"Presented by Usha","hi":"उषा जी की ओर से"},"title":{"en":["Nani ka","Khazana"],"hi":["नानी का","खज़ाना"]},"skip":{"en":"Skip","hi":"छोड़ें"},"gate":{"tap":{"en":"Tap to begin the show","hi":"शो शुरू करने के लिए टैप करें"},"quiet":{"en":"Start without sound","hi":"बिना आवाज़ के शुरू करें"}}}]]}]}]]}]],null],null],["$L96",null]]]]
+96:[["$","meta","0",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","1",{"charSet":"utf-8"}],["$","title","2",{"children":"Usha's story | Nani ka Khazana"}],["$","meta","3",{"name":"description","content":"Nani's handwritten recipe book: 41 recipes, written by Usha for the children."}],["$","meta","4",{"name":"robots","content":"noindex, nofollow"}],["$","link","5",{"rel":"icon","href":"/nani-khazana/icon.svg?b74df27e9cec696e","type":"image/svg+xml","sizes":"any"}],["$","meta","6",{"name":"next-size-adjust"}]]
+1:null
