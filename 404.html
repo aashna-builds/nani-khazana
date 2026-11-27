@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Nani ka Khazana</title>
+<style>
+:root{--maroon:#5e1420;--gold:#e0b25a;--cream:#fbf3e4}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0}
+body{display:flex;align-items:center;justify-content:center;background:radial-gradient(ellipse at 50% 30%,#7a1f2b,var(--maroon) 70%);color:var(--cream);font-family:Georgia,"Times New Roman",serif;padding:16px}
+.card{width:100%;max-width:380px;text-align:center;padding:36px 28px;border:2px solid var(--gold);border-radius:16px;background:rgba(0,0,0,.18);box-shadow:0 0 0 6px rgba(224,178,90,.12)}
+h1{margin:0 0 4px;font-size:30px;color:var(--gold);letter-spacing:.5px}
+.hi{margin:0 0 20px;font-size:18px;opacity:.85}
+p{margin:0 0 18px;font-size:16px;line-height:1.4}
+input{width:100%;padding:14px;font-size:18px;border-radius:10px;border:2px solid var(--gold);background:var(--cream);color:#2a0b10;text-align:center;font-family:inherit}
+button{margin-top:14px;width:100%;padding:14px;font-size:18px;border:0;border-radius:10px;background:var(--gold);color:#3a0f16;font-weight:bold;font-family:inherit;cursor:pointer}
+button:disabled{opacity:.6;cursor:wait}
+#err{min-height:22px;margin-top:12px;font-size:15px;color:#ffd0c8}
+</style>
+</head>
+<body>
+<form class="card" id="f" autocomplete="off">
+<h1>Nani ka Khazana</h1>
+<div class="hi">नानी का ख़ज़ाना</div>
+<p>A private family book.<br>Enter the family passcode.<br><span lang="hi">परिवार का पासकोड डालें</span></p>
+<input id="pw" type="password" placeholder="Passcode" autocapitalize="none" autocorrect="off" spellcheck="false" aria-label="Passcode" autofocus>
+<button id="go" type="submit">Open · खोलें</button>
+<div id="err" role="alert"></div>
+</form>
+<script>
+var CFG = {"salt":"3fcded84f8435c0b43ea26da9db173ed","iter":600000,"base":"/nani-khazana"};
+var tries = 0;
+var $ = function (i) { return document.getElementById(i); };
+function hex2buf(h) { var a = new Uint8Array(h.length / 2); for (var i = 0; i < a.length; i++) a[i] = parseInt(h.substr(i * 2, 2), 16); return a; }
+function sleep(ms) { return new Promise(function (r) { setTimeout(r, ms); }); }
+function putKeys(rec) {
+  return new Promise(function (res, rej) {
+    var r = indexedDB.open("khz", 1);
+    r.onupgradeneeded = function () { r.result.createObjectStore("s"); };
+    r.onerror = function () { rej(r.error); };
+    r.onsuccess = function () {
+      var t = r.result.transaction("s", "readwrite");
+      t.objectStore("s").put(rec, "keys");
+      t.oncomplete = res;
+      t.onerror = function () { rej(t.error); };
+    };
+  });
+}
+$("f").addEventListener("submit", async function (e) {
+  e.preventDefault();
+  var err = $("err"), btn = $("go");
+  err.textContent = "";
+  if (!window.isSecureContext || !navigator.serviceWorker || !window.indexedDB) {
+    err.textContent = "This browser can't open the book (needs a secure page and service workers).";
+    return;
+  }
+  btn.disabled = true;
+  try {
+    var base = await crypto.subtle.importKey("raw", new TextEncoder().encode($("pw").value), "PBKDF2", false, ["deriveBits"]);
+    var bits = new Uint8Array(await crypto.subtle.deriveBits({ name: "PBKDF2", salt: hex2buf(CFG.salt), iterations: CFG.iter, hash: "SHA-256" }, base, 512));
+    var aes = await crypto.subtle.importKey("raw", bits.slice(0, 32), "AES-GCM", false, ["decrypt"]);
+    var hmac = await crypto.subtle.importKey("raw", bits.slice(32), { name: "HMAC", hash: "SHA-256" }, false, ["sign"]);
+    var v = new Uint8Array(await (await fetch(CFG.base + "/v.bin")).arrayBuffer());
+    var ok = false;
+    try {
+      var t = await crypto.subtle.decrypt({ name: "AES-GCM", iv: v.slice(0, 12) }, aes, v.slice(12));
+      ok = new TextDecoder().decode(t) === "nani-ok";
+    } catch (x) {}
+    if (!ok) {
+      tries++;
+      await sleep(Math.min(1000 * tries, 8000));
+      err.textContent = "That isn't the passcode. Try again.";
+      btn.disabled = false;
+      return;
+    }
+    await putKeys({ aes: aes, hmac: hmac, exp: Date.now() + 30 * 864e5 });
+    await navigator.serviceWorker.register(CFG.base + "/sw.js", { scope: CFG.base + "/" });
+    await navigator.serviceWorker.ready;
+    location.reload();
+  } catch (x) {
+    err.textContent = "Something went wrong. Please try again.";
+    btn.disabled = false;
+  }
+});
+</script>
+</body>
+</html>
