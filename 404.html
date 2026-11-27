@@ -62,7 +62,7 @@ $("f").addEventListener("submit", async function (e) {
   var err = $("err"), btn = $("go");
   err.textContent = "";
   if (!window.isSecureContext || !navigator.serviceWorker || !window.indexedDB) {
-    err.textContent = "This browser can't open the book (needs a secure page and service workers).";
+    err.textContent = "This in-app browser can't open the book. Tap the ⋯ menu and choose Open in Safari or Open in Chrome, then try again.";
     return;
   }
   btn.disabled = true;
